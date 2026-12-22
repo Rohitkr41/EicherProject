@@ -39,7 +39,7 @@ public class VisualAcuityTest extends BaseTest {
 
 			// ===== OPEN PATIENT =====
 			ClinicalPage clinical = new ClinicalPage(driver);
-			clinical.searchByDate("01/10/2026", "30/12/2026");
+			clinical.searchByDate("01/11/2026", "30/12/2026");
 			clinical.clickValidRecord();
 			System.out.println("✅ Patient opened");
 
